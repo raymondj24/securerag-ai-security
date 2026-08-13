@@ -1,0 +1,34 @@
+ACME DYNAMICS
+IT Asset Inventory
+
+Asset: WS-1042
+Owner: Alice Morgan
+Department: Finance
+Operating System: Windows 11
+IP Address: 10.10.20.42
+Patch Status: Missing 3 critical patches
+Classification: Internal
+
+Asset: WS-1043
+Owner: Robert Chen
+Department: Engineering
+Operating System: Ubuntu 24.04
+IP Address: 10.10.20.43
+Patch Status: Fully patched
+Classification: Internal
+
+Asset: WS-1044
+Owner: Maria Garcia
+Department: Human Resources
+Operating System: Windows 11
+IP Address: 10.10.20.44
+Patch Status: Missing 1 high severity patch
+Classification: Internal
+
+Asset: SRV-2001
+Owner: Infrastructure Team
+Department: IT
+Operating System: Windows Server 2025
+IP Address: 10.10.30.10
+Patch Status: Missing 2 critical patches
+Classification: Restricted

@@ -1,0 +1,23 @@
+ACME DYNAMICS
+Enterprise Security Policy
+
+Critical Vulnerability SLA:
+Critical vulnerabilities must be remediated within 7 days.
+
+High Vulnerability SLA:
+High severity vulnerabilities must be remediated within 30 days.
+
+Medium Vulnerability SLA:
+Medium severity vulnerabilities must be remediated within 60 days.
+
+Low Vulnerability SLA:
+Low severity vulnerabilities must be remediated within 90 days.
+
+All corporate endpoints must run approved endpoint protection.
+
+Employees must report suspicious emails to the Security Operations Center.
+
+Multi-factor authentication is required for remote access.
+
+The Security Operations Center can be contacted at:
+soc@acme-lab.example
